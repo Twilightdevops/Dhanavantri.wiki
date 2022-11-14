@@ -1,0 +1,1 @@
+Today architecture of github discussed @working home directory,staging,git commit to  push remote repository.
